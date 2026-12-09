@@ -1,11 +1,11 @@
-## dreamGen 1.0.6
+## dreamGen 1.0.7
 
-Fixes the crash when a game is loaded.
+Crash details.
 
-- Games no longer close the app as soon as they start. The sound output the emulator core needs was missing; it is now included
-- Game sound plays through Android's low-latency game audio. If the phone can't open sound, the game carries on without it instead of closing
-- Nothing else changed; saves, VMUs and rooms carry over from 1.0.5
+- If dreamGen closes unexpectedly, the next launch offers to save the crash details as a file, so the problem can be found
+- Nothing is sent anywhere: you choose where the file is saved, for example Google Drive
+- Includes the 1.0.6 sound fix; saves, VMUs and rooms carry over
 
-The matching GPL source code is attached as dreamGen-1.0.6-source.zip.
+The matching GPL source code is attached as dreamGen-1.0.7-source.zip.
 
 Download dreamGen.apk below, or from https://torusapps.com/dreamgen/
