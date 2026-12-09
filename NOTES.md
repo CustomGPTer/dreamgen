@@ -1,14 +1,11 @@
-## dreamGen 1.0.4
+## dreamGen 1.0.5
 
-The first release on torusapps.com.
+A new opening screen.
 
-A private Sega Dreamcast emulator for Android, built on the Flycast core.
+- Rebuilt opening screen: the mark, name and tagline now sit exactly in the centre of every screen
+- New 2-second opening animation: a drifting starfield, a comet tracing the orbit, the star blooming with a soft flare and the name rising in letter by letter
+- Nothing else changed; saves, VMUs and rooms carry over from 1.0.4
 
-- Plays your own Dreamcast discs from GDI, CHD, CDI and M3U files
-- Save states, VMUs, covers and favourites, all on your phone
-- Play with friends over Wi-Fi, Wi-Fi Direct or Bluetooth, with no server
-- No accounts, no adverts, no tracking
-
-The matching GPL source code is attached as dreamGen-1.0.4-source.zip.
+The matching GPL source code is attached as dreamGen-1.0.5-source.zip.
 
 Download dreamGen.apk below, or from https://torusapps.com/dreamgen/
