@@ -1,11 +1,11 @@
-## dreamGen 1.0.5
+## dreamGen 1.0.6
 
-A new opening screen.
+Fixes the crash when a game is loaded.
 
-- Rebuilt opening screen: the mark, name and tagline now sit exactly in the centre of every screen
-- New 2-second opening animation: a drifting starfield, a comet tracing the orbit, the star blooming with a soft flare and the name rising in letter by letter
-- Nothing else changed; saves, VMUs and rooms carry over from 1.0.4
+- Games no longer close the app as soon as they start. The sound output the emulator core needs was missing; it is now included
+- Game sound plays through Android's low-latency game audio. If the phone can't open sound, the game carries on without it instead of closing
+- Nothing else changed; saves, VMUs and rooms carry over from 1.0.5
 
-The matching GPL source code is attached as dreamGen-1.0.5-source.zip.
+The matching GPL source code is attached as dreamGen-1.0.6-source.zip.
 
 Download dreamGen.apk below, or from https://torusapps.com/dreamgen/
