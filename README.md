@@ -12,10 +12,26 @@
 
 dreamGen plays your own Dreamcast discs from GDI, CHD, CDI and M3U files, with save states, VMUs, covers and favourites, built-in BIOS emulation, and multiplayer with nearby phones over Wi-Fi, Wi-Fi Direct or Bluetooth. No adverts, no account and no tracking.
 
-- Plays your own Dreamcast discs from GDI, CHD, CDI and M3U files
-- Save states, VMUs, covers and favourites, all on your phone
-- Play with friends over Wi-Fi, Wi-Fi Direct or Bluetooth, with no server
-- No accounts, no adverts, no tracking
+### Playing
+
+- **Flycast core:** A proven Dreamcast emulator, packaged for Android.
+- **Built-in BIOS emulation:** Or add your own Dreamcast BIOS if you prefer.
+- **Multi-disc games:** M3U playlists keep discs in order and saves with the right disc.
+- **Save states:** Save anywhere, with checkpoints that are checked before you load them.
+
+### Your library
+
+- **Covers and favourites:** Your games laid out the way you like.
+- **VMUs:** Memory cards kept per game, with shared VMU cards when you want them.
+- **Controller Studio:** Move and resize every on-screen button.
+- **Private copies:** Imported games and saves stay in the app's private storage unless you export them.
+
+### Playing together
+
+- **Same Wi-Fi:** Join by room QR or a six-digit code.
+- **Wi-Fi Direct:** Phone to phone, with no router.
+- **Bluetooth:** Pair the phones in Android's settings first.
+- **No server:** Rooms run between the phones themselves.
 
 > **Please read before you download:** Playing copies of games you have no right to copy can break copyright law. [What the law says](https://torusapps.com/law/#dreamgen).
 
